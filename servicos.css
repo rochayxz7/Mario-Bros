@@ -1,0 +1,381 @@
+/* CONFIGURAÇÕES GERAIS */
+
+.pagina-servicos {
+    background-color: #0a0c10;
+    color: #fff;
+    min-height: 100vh;
+}
+
+.conteudo-servicos {
+    max-width: 1300px;
+    margin: auto;
+    padding: 40px 50px;
+}
+
+.cabecalho nav a[aria-current="page"] {
+    color: #e52521;
+}
+
+/* INTRODUÇÃO */
+
+.introducao-servicos {
+    text-align: center;
+    padding: 35px 0 50px;
+}
+
+.introducao-servicos span {
+    color: #18d80f;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.introducao-servicos h1 {
+    font-size: 52px;
+    margin: 10px 0;
+}
+
+.introducao-servicos p {
+    color: #bbb;
+    font-size: 18px;
+    max-width: 650px;
+    margin: auto;
+}
+
+/* CARDS DE SERVIÇOS */
+
+.lista-servicos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.card-servico {
+    background-color: #14171c;
+    border: 1px solid #292d35;
+    border-radius: 15px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: 0.3s;
+}
+
+.card-servico:hover {
+    transform: translateY(-7px);
+    border-color: #c51111;
+    box-shadow: 0 8px 30px rgba(197, 17, 17, 0.15);
+}
+
+.icone-servico {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.card-servico h2 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.card-servico p {
+    font-size: 16px;
+    color: #b5b5b5;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    flex: 1;
+}
+
+.card-servico button,
+.chamada-final button {
+    background-color: #c51111;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 20px;
+    width: auto;
+    height: auto;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card-servico button:hover,
+.chamada-final button:hover {
+    background-color: #e52521;
+    transform: scale(1.03);
+}
+
+/* DIFERENCIAIS */
+
+.diferenciais {
+    margin-top: 80px;
+    text-align: center;
+}
+
+.diferenciais h2,
+.faq h2 {
+    font-size: 34px;
+    margin-bottom: 30px;
+}
+
+.lista-diferenciais {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.lista-diferenciais article {
+    background-color: #14171c;
+    border: 1px solid #292d35;
+    border-radius: 10px;
+    padding: 25px 15px;
+    transition: 0.3s;
+}
+
+.lista-diferenciais article:hover {
+    border-color: #18a83b;
+    transform: translateY(-5px);
+}
+
+.lista-diferenciais span {
+    font-size: 35px;
+}
+
+.lista-diferenciais h3 {
+    color: #18d80f;
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.lista-diferenciais p {
+    color: #bbb;
+    font-size: 15px;
+}
+
+/* PERGUNTAS FREQUENTES */
+
+.faq {
+    max-width: 850px;
+    margin: 80px auto;
+}
+
+.faq h2 {
+    text-align: center;
+}
+
+.item-faq {
+    background-color: #14171c;
+    border: 1px solid #292d35;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.pergunta {
+    width: 100%;
+    height: auto;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    gap: 15px;
+    cursor: pointer;
+}
+
+.pergunta span {
+    color: #18d80f;
+    font-size: 25px;
+    transition: 0.3s;
+}
+
+.resposta {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+}
+
+.resposta p {
+    color: #bbb;
+    padding: 0 20px 20px;
+    font-size: 16px;
+}
+
+.item-faq.ativo {
+    border-color: #18a83b;
+}
+
+.item-faq.ativo .pergunta span {
+    transform: rotate(45deg);
+}
+
+/* CHAMADA FINAL */
+
+.chamada-final {
+    background: linear-gradient(135deg, #202020, #14171c);
+    border: 1px solid #333;
+    border-radius: 15px;
+    padding: 45px 25px;
+    text-align: center;
+}
+
+.chamada-final h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.chamada-final p {
+    color: #bbb;
+    margin-bottom: 25px;
+    font-size: 18px;
+}
+
+/* SELETOR DE SERVIÇOS */
+
+.formulario select {
+    width: 100%;
+    min-height: 45px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #fff;
+    color: #333;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.formulario select:focus {
+    outline: 2px solid #c51111;
+    border-color: #c51111;
+}
+
+.formulario h2 {
+    color: #222;
+    text-align: center;
+}
+
+.formulario {
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.formulario button:disabled {
+    background-color: #555;
+    cursor: not-allowed;
+    opacity: 0.7;
+    transform: none;
+}
+
+/* RODAPÉ */
+
+.rodape-servicos {
+    text-align: center;
+    padding: 35px 20px;
+    background-color: #08090c;
+    border-top: 1px solid #292d35;
+    margin-top: 30px;
+}
+
+.rodape-servicos img {
+    width: 50px;
+    margin-bottom: 15px;
+}
+
+.rodape-servicos p {
+    font-size: 14px;
+    color: #999;
+    margin: 5px 0;
+}
+
+.rodape-servicos strong {
+    color: #e52521;
+    letter-spacing: 2px;
+}
+
+/* TABLETS */
+
+@media (max-width: 1000px) {
+
+    .lista-servicos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .lista-diferenciais {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .conteudo-servicos {
+        padding: 30px;
+    }
+
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+
+    .pagina-servicos .cabecalho {
+        flex-direction: column;
+        padding: 20px 10px;
+        gap: 15px;
+    }
+
+    .pagina-servicos .cabecalho nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .pagina-servicos .cabecalho nav a {
+        font-size: 16px;
+    }
+
+    .conteudo-servicos {
+        padding: 20px;
+    }
+
+    .introducao-servicos h1 {
+        font-size: 36px;
+    }
+
+    .introducao-servicos p {
+        font-size: 16px;
+    }
+
+    .lista-servicos {
+        grid-template-columns: 1fr;
+    }
+
+    .card-servico {
+        padding: 25px;
+    }
+
+    .card-servico button {
+        width: 100%;
+    }
+
+    .lista-diferenciais {
+        grid-template-columns: 1fr;
+    }
+
+    .diferenciais h2,
+    .faq h2,
+    .chamada-final h2 {
+        font-size: 27px;
+    }
+
+    .pergunta {
+        font-size: 16px;
+    }
+
+    .chamada-final {
+        padding: 30px 20px;
+    }
+
+}

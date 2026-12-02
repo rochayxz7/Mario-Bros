@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mukta+Malar:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <title>Mario Bros</title>
+    <!-- FAVICON -->
+<link rel="icon" type="image/png" href="img/logo-cabecalho.png">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header class="cabecalho">
+
+        <img src="img/logo-cabecalho.png" alt="Logo Mario">
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="servicos.html">Nossos Serviços</a>
+            <a href="#contato" onclick="mostrarForm(); return false;">Contato</a>
+        </nav>
+
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+
+    <main class="caixa-principal">
+
+        <div class="container">
+
+            <img src="img/logo.png" alt="Logo Mario Bros" class="logo-mario">
+
+            <p>
+                🔧 Encanadores Mario &amp; Luigi - Resolvendo
+                seus problemas hidráulicos com estilo! 🔧
+            </p>
+
+            <p>
+                Você já se encontrou em uma situação de
+                emergência com encanamento? Vazamentos
+                inesperados, canos entupidos ou torneiras
+                que não param de pingar?
+            </p>
+
+            <p>
+                Não se preocupe, porque estamos aqui para
+                salvar o dia! Apresentamos a vocês os
+                encanadores mais famosos do Reino dos
+                Cogumelos - Mario e Luigi!
+            </p>
+
+            <button type="button" onclick="mostrarForm()">
+                Entre em Contato
+            </button>
+
+        </div>
+
+        <div class="mario-luigi-container">
+
+            <img src="img/mario.png" alt="Mario e Luigi" class="mario-luigi">
+
+        </div>
+
+    </main>
+
+    <!-- VÍDEO DE FUNDO -->
+
+    <div class="video-container">
+
+        <video src="img/video.mp4" autoplay loop muted playsinline>
+        </video>
+
+        <div class="mascara-video"></div>
+
+    </div>
+
+    <!-- WHATSAPP COM MENSAGEM AUTOMÁTICA -->
+
+    <div class="whatsapp-container">
+
+        <a href="https://wa.me/5531999465062?text=Ol%C3%A1%2C%20Mario%20%26%20Luigi%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20um%20servi%C3%A7o%20de%20encanamento.%20Poderiam%20me%20ajudar%3F"
+            class="link-whatsapp" target="_blank" rel="noopener noreferrer">
+
+            <img src="img/whatsapp.png" alt="Entre em contato pelo WhatsApp" class="whatsapp">
+
+        </a>
+
+    </div>
+
+    <!-- MÁSCARA DO FORMULÁRIO -->
+
+    <div class="mascara-formulario" onclick="esconderForm()"></div>
+
+    <!-- FORMULÁRIO DE CONTATO -->
+
+    <form class="formulario" id="contato" action="https://formspree.io/f/xnpdevvw" method="POST">
+
+        <h2>Solicite seu orçamento</h2>
+
+        <input type="hidden" name="_subject" value="Novo orçamento - Mario Bros">
+
+        <input type="text" name="nome" placeholder="Seu nome" required>
+
+        <input type="email" name="email" placeholder="Seu e-mail" required>
+
+        <input type="tel" name="telefone" placeholder="Seu telefone" required>
+
+        <textarea name="mensagem" placeholder="Descreva seu problema" required></textarea>
+
+        <button type="submit">
+            Solicitar orçamento
+        </button>
+
+        <button type="button" onclick="esconderForm()">
+            Fechar
+        </button>
+
+    </form>
+    <!-- ABA LATERAL DO FORMULÁRIO -->
+
+    <button class="aba-formulario" type="button" onclick="mostrarForm()">
+        Fale Conosco ❯
+    </button>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

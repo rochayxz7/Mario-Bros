@@ -1,0 +1,568 @@
+/* ========================================
+   CONFIGURAÇÕES GERAIS
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Mukta Malar', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #0a0c10;
+    color: #fff;
+    isolation: isolate;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+button,
+a,
+input,
+textarea,
+select {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* ========================================
+   CABEÇALHO
+======================================== */
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 25px 40px;
+}
+
+.cabecalho img {
+    width: 70px;
+    height: auto;
+    display: block;
+}
+
+.cabecalho nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.cabecalho a {
+    color: #fff;
+    font-size: 24px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cabecalho a:hover,
+.cabecalho nav a[aria-current="page"] {
+    color: #e52521;
+}
+
+/* ========================================
+   CONTEÚDO PRINCIPAL
+======================================== */
+
+.caixa-principal {
+    display: flex;
+    min-height: calc(100vh - 130px);
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px 7%;
+    gap: 40px;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    min-width: 0;
+}
+
+.logo-mario {
+    width: 350px;
+    max-width: 100%;
+    margin-bottom: 20px;
+}
+
+.titulo-inicio {
+    color: #fff;
+    font-size: 32px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.container p {
+    color: #fff;
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.mario-luigi-container {
+    min-width: 0;
+}
+
+.mario-luigi {
+    width: 42%;
+    max-width: 500px;
+    height: auto;
+    max-height: 500px;
+    object-fit: contain;
+}
+
+/* ========================================
+   BOTÕES
+======================================== */
+
+button {
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.container button,
+.formulario button {
+    background-color: #c51111;
+    color: #fff;
+    width: 200px;
+    min-height: 50px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-top: 25px;
+    padding: 10px 15px;
+}
+
+.container button:hover,
+.formulario button:hover {
+    background-color: #ff2020;
+    transform: translateY(-2px);
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid #18d80f;
+    outline-offset: 4px;
+}
+
+/* ========================================
+   VÍDEO DE FUNDO
+======================================== */
+
+.video-container {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.video-container video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.mascara-video {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(109deg,
+            rgba(10, 12, 16, 0.99) 15%,
+            rgba(10, 12, 16, 0.7) 50%,
+            rgba(10, 12, 16, 0.99) 85%);
+}
+
+/* ========================================
+   BOTÃO FLUTUANTE DE CONTATO
+======================================== */
+
+.link-whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: block;
+    z-index: 10;
+}
+
+.link-whatsapp img {
+    width: 60px;
+    height: auto;
+    display: block;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.link-whatsapp img:hover {
+    transform: scale(1.12);
+}
+
+/* ========================================
+   FORMULÁRIO DE CONTATO
+======================================== */
+
+.formulario {
+    background-color: #fff;
+    color: #222;
+    position: fixed;
+    top: 50%;
+    left: -100%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 25px;
+    border-radius: 12px;
+    width: 380px;
+    max-width: calc(100% - 30px);
+    max-height: 90vh;
+    max-height: 90dvh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    z-index: 30;
+    transition: left 0.5s ease-in-out;
+    box-shadow: 0 5px 30px rgba(0, 0, 0, 0.5);
+}
+
+.formulario h2 {
+    color: #222;
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+/* CAMPOS DO FORMULÁRIO */
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+    width: 100%;
+    min-height: 45px;
+    flex-shrink: 0;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    color: #222;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.formulario input:focus,
+.formulario select:focus,
+.formulario textarea:focus {
+    border-color: #18a83b;
+    box-shadow: 0 0 0 2px rgba(24, 168, 59, 0.15);
+}
+
+.formulario select {
+    cursor: pointer;
+}
+
+.formulario textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* BOTÕES DO FORMULÁRIO */
+
+.formulario button {
+    width: 100%;
+    margin-top: 0;
+    flex-shrink: 0;
+}
+
+.formulario button[type="button"] {
+    background-color: #292929;
+}
+
+.formulario button[type="button"]:hover {
+    background-color: #444;
+}
+
+.formulario button:disabled {
+    background-color: #555;
+    color: #fff;
+    cursor: not-allowed;
+    opacity: 0.7;
+    transform: none;
+}
+
+/* ========================================
+   MÁSCARA DO FORMULÁRIO
+======================================== */
+
+.mascara-formulario {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(4px);
+    visibility: hidden;
+    opacity: 0;
+    z-index: 20;
+    transition: opacity 0.5s, visibility 0.5s;
+}
+
+/* ========================================
+   ABA LATERAL DO FORMULÁRIO
+======================================== */
+
+.aba-formulario {
+    position: fixed;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    writing-mode: vertical-rl;
+    width: 35px;
+    height: 160px;
+    background-color: #fff;
+    color: #000;
+    border: none;
+    border-radius: 0 6px 6px 0;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 0;
+    z-index: 15;
+    transition: 0.3s;
+}
+
+.aba-formulario:hover {
+    background-color: #e52521;
+    color: #fff;
+    transform: translateY(-50%);
+    width: 42px;
+}
+
+/* ========================================
+   RODAPÉ
+======================================== */
+
+.rodape-inicio {
+    background-color: rgba(10, 12, 16, 0.95);
+    border-top: 1px solid #292929;
+    padding: 30px 70px;
+    text-align: center;
+}
+
+.rodape-inicio p {
+    color: #aaa;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.rodape-inicio strong {
+    color: #e52521;
+    letter-spacing: 2px;
+}
+
+/* ========================================
+   RESPONSIVIDADE - TABLETS
+======================================== */
+
+@media (max-width: 1024px) {
+
+    .cabecalho {
+        padding: 25px;
+    }
+
+    .cabecalho a {
+        font-size: 20px;
+    }
+
+    .caixa-principal {
+        padding: 40px 5%;
+        gap: 25px;
+    }
+
+    .container p {
+        font-size: 18px;
+    }
+
+    .logo-mario {
+        width: 300px;
+    }
+
+    .mario-luigi {
+        width: 40%;
+    }
+
+}
+
+/* ========================================
+   RESPONSIVIDADE - CELULARES
+======================================== */
+
+@media (max-width: 768px) {
+
+    .cabecalho {
+        flex-direction: column;
+        justify-content: center;
+        padding: 20px 15px;
+        gap: 15px;
+    }
+
+    .cabecalho img {
+        width: 55px;
+    }
+
+    .cabecalho nav {
+        width: 100%;
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .cabecalho a {
+        font-size: 17px;
+    }
+
+    .caixa-principal {
+        min-height: auto;
+        flex-direction: column;
+        padding: 30px 35px 60px;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .container {
+        max-width: 500px;
+    }
+
+    .titulo-inicio {
+        font-size: 26px;
+    }
+
+    .logo-mario {
+        width: 250px;
+    }
+
+    .container p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .mario-luigi {
+        height: auto;
+        width: 280px;
+        max-width: 90%;
+    }
+
+    .container button {
+        width: 100%;
+        max-width: 280px;
+        margin-top: 20px;
+    }
+
+    .link-whatsapp {
+        bottom: 15px;
+        right: 15px;
+    }
+
+    .link-whatsapp img {
+        width: 50px;
+    }
+
+    .formulario {
+        width: 350px;
+        padding: 18px;
+        gap: 10px;
+    }
+
+    .formulario h2 {
+        font-size: 23px;
+    }
+
+    .aba-formulario {
+        width: 27px;
+        height: 140px;
+        font-size: 12px;
+    }
+
+    .aba-formulario:hover {
+        width: 27px;
+    }
+
+    .rodape-inicio {
+        padding: 25px 50px;
+    }
+
+    .rodape-inicio p {
+        font-size: 12px;
+    }
+
+}
+
+/* ========================================
+   CELULARES MENORES
+======================================== */
+
+@media (max-width: 380px) {
+
+    .cabecalho nav {
+        gap: 12px;
+    }
+
+    .cabecalho a {
+        font-size: 14px;
+    }
+
+    .caixa-principal {
+        padding: 25px 32px 45px;
+    }
+
+    .logo-mario {
+        width: 210px;
+    }
+
+    .mario-luigi {
+        width: 230px;
+    }
+
+    .formulario {
+        padding: 15px;
+    }
+
+    .formulario h2 {
+        font-size: 20px;
+    }
+
+}
+
+/* ========================================
+   ACESSIBILIDADE
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .video-container video {
+        display: none;
+    }
+
+}

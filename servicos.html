@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Conheça os serviços hidráulicos de Mario e Luigi.">
+
+    <title>Nossos Serviços - Mario Bros</title>
+
+    <link rel="icon" type="image/png"
+        href="img/logo-cabecalho.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Mukta+Malar:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="stylesheet" href="servicos.css">
+
+</head>
+
+<body class="pagina-servicos">
+
+    <!-- CABEÇALHO -->
+
+    <header class="cabecalho">
+
+        <a href="index.html">
+            <img src="img/logo-cabecalho.png" alt="Logo Mario">
+        </a>
+
+        <nav aria-label="Menu principal">
+
+            <a href="index.html">Home</a>
+
+            <a href="servicos.html" aria-current="page">
+                Nossos Serviços
+            </a>
+
+            <a href="#contato" onclick="mostrarForm(); return false;">
+                Contato
+            </a>
+
+        </nav>
+
+    </header>
+
+    <main class="conteudo-servicos">
+
+        <!-- INTRODUÇÃO -->
+
+        <section class="introducao-servicos">
+
+            <span>QUALIDADE E CONFIANÇA</span>
+
+            <h1>Nossos Serviços</h1>
+
+            <p>
+                Nenhum problema hidráulico é grande demais
+                para Mario e Luigi. Conheça nossas soluções
+                e solicite seu orçamento!
+            </p>
+
+        </section>
+
+        <!-- CARDS DE SERVIÇOS -->
+
+        <section class="lista-servicos">
+
+            <article class="card-servico">
+
+                <div class="icone-servico">🔧</div>
+
+                <h2>Reparos hidráulicos</h2>
+
+                <p>
+                    Consertamos torneiras, registros,
+                    tubulações e outros problemas hidráulicos.
+                </p>
+
+                <button type="button"
+                    onclick="mostrarForm('Reparos hidráulicos')">
+                    Solicitar serviço
+                </button>
+
+            </article>
+
+            <article class="card-servico">
+
+                <div class="icone-servico">💧</div>
+
+                <h2>Caça-vazamentos</h2>
+
+                <p>
+                    Identificamos vazamentos e ajudamos
+                    a evitar desperdícios e danos ao imóvel.
+                </p>
+
+                <button type="button"
+                    onclick="mostrarForm('Caça-vazamentos')">
+                    Solicitar serviço
+                </button>
+
+            </article>
+
+            <article class="card-servico">
+
+                <div class="icone-servico">🚿</div>
+
+                <h2>Desentupimento</h2>
+
+                <p>
+                    Soluções para pias, ralos, vasos
+                    sanitários e tubulações entupidas.
+                </p>
+
+                <button type="button"
+                    onclick="mostrarForm('Desentupimento')">
+                    Solicitar serviço
+                </button>
+
+            </article>
+
+            <article class="card-servico">
+
+                <div class="icone-servico">🛠️</div>
+
+                <h2>Instalações hidráulicas</h2>
+
+                <p>
+                    Instalação de torneiras, chuveiros,
+                    tubulações e equipamentos hidráulicos.
+                </p>
+
+                <button type="button"
+                    onclick="mostrarForm('Instalações hidráulicas')">
+                    Solicitar serviço
+                </button>
+
+            </article>
+
+            <article class="card-servico">
+
+                <div class="icone-servico">🚨</div>
+
+                <h2>Atendimento emergencial</h2>
+
+                <p>
+                    Atendimento para situações urgentes
+                    que precisam de uma solução rápida.
+                </p>
+
+                <button type="button"
+                    onclick="mostrarForm('Atendimento emergencial')">
+                    Solicitar serviço
+                </button>
+
+            </article>
+
+            <article class="card-servico">
+
+                <div class="icone-servico">⚙️</div>
+
+                <h2>Manutenção preventiva</h2>
+
+                <p>
+                    Prevenimos problemas hidráulicos
+                    antes que se tornem grandes prejuízos.
+                </p>
+
+                <button type="button"
+                    onclick="mostrarForm('Manutenção preventiva')">
+                    Solicitar serviço
+                </button>
+
+            </article>
+
+        </section>
+
+        <!-- DIFERENCIAIS -->
+
+        <section class="diferenciais">
+
+            <h2>Por que escolher Mario e Luigi?</h2>
+
+            <div class="lista-diferenciais">
+
+                <article>
+                    <span>⚡</span>
+                    <h3>Agilidade</h3>
+                    <p>Soluções rápidas e eficientes.</p>
+                </article>
+
+                <article>
+                    <span>🛡️</span>
+                    <h3>Segurança</h3>
+                    <p>Cuidado com cada detalhe.</p>
+                </article>
+
+                <article>
+                    <span>⭐</span>
+                    <h3>Qualidade</h3>
+                    <p>Compromisso com o resultado.</p>
+                </article>
+
+                <article>
+                    <span>🤝</span>
+                    <h3>Confiança</h3>
+                    <p>Atendimento com transparência.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- PERGUNTAS FREQUENTES -->
+
+        <section class="faq">
+
+            <h2>Perguntas frequentes</h2>
+
+            <div class="item-faq">
+
+                <button type="button" class="pergunta">
+                    Como solicitar um orçamento?
+                    <span>+</span>
+                </button>
+
+                <div class="resposta">
+                    <p>
+                        Escolha o serviço desejado e preencha
+                        nosso formulário de contato.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="item-faq">
+
+                <button type="button" class="pergunta">
+                    Vocês realizam atendimentos emergenciais?
+                    <span>+</span>
+                </button>
+
+                <div class="resposta">
+                    <p>
+                        Sim! Selecione a opção de atendimento
+                        emergencial no formulário.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="item-faq">
+
+                <button type="button" class="pergunta">
+                    Como receberei meu orçamento?
+                    <span>+</span>
+                </button>
+
+                <div class="resposta">
+                    <p>
+                        Nossa equipe poderá entrar em contato
+                        pelos dados informados na solicitação.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="item-faq">
+
+                <button type="button" class="pergunta">
+                    Posso solicitar outros serviços?
+                    <span>+</span>
+                </button>
+
+                <div class="resposta">
+                    <p>
+                        Sim! Selecione Outros serviços e
+                        descreva sua necessidade.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CHAMADA FINAL -->
+
+        <section class="chamada-final">
+
+            <h2>Precisando de ajuda?</h2>
+
+            <p>
+                Mario e Luigi estão prontos para sua próxima missão!
+            </p>
+
+            <button type="button" onclick="mostrarForm()">
+                Solicitar orçamento
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- BOTÃO FLUTUANTE -->
+
+    <a href="#contato"
+        class="link-whatsapp"
+        aria-label="Abrir formulário de contato"
+        onclick="mostrarForm(); return false;">
+
+        <img src="img/whatsapp.png" alt="Contato">
+
+    </a>
+
+    <!-- MÁSCARA DO FORMULÁRIO -->
+
+    <div class="mascara-formulario"
+        onclick="esconderForm()">
+    </div>
+
+    <!-- FORMULÁRIO CORRIGIDO -->
+
+    <form class="formulario"
+        id="contato"
+        action="https://formspree.io/f/xnpdevvw"
+        method="POST">
+
+        <h2>Solicite seu orçamento</h2>
+
+        <input type="hidden"
+            name="_subject"
+            value="Novo orçamento - Mario Bros">
+
+        <input type="hidden"
+            name="origem"
+            value="Página de serviços">
+
+        <input type="text"
+            name="nome"
+            placeholder="Seu nome"
+            aria-label="Seu nome"
+            autocomplete="name"
+            required>
+
+        <input type="email"
+            name="email"
+            placeholder="Seu e-mail"
+            aria-label="Seu e-mail"
+            autocomplete="email"
+            required>
+
+        <input type="tel"
+            name="telefone"
+            placeholder="Seu telefone"
+            aria-label="Seu telefone"
+            autocomplete="tel"
+            required>
+
+        <!-- SELETOR DE SERVIÇOS -->
+
+        <select name="servico"
+            id="servico-selecionado"
+            aria-label="Serviço desejado"
+            required>
+
+            <option value="" disabled selected>
+                Selecione o serviço desejado
+            </option>
+
+            <option value="Reparos hidráulicos">
+                Reparos hidráulicos
+            </option>
+
+            <option value="Caça-vazamentos">
+                Caça-vazamentos
+            </option>
+
+            <option value="Desentupimento">
+                Desentupimento
+            </option>
+
+            <option value="Instalações hidráulicas">
+                Instalações hidráulicas
+            </option>
+
+            <option value="Atendimento emergencial">
+                Atendimento emergencial
+            </option>
+
+            <option value="Manutenção preventiva">
+                Manutenção preventiva
+            </option>
+
+            <option value="Outros serviços">
+                Outros serviços
+            </option>
+
+        </select>
+
+        <textarea name="mensagem"
+            placeholder="Descreva seu problema"
+            aria-label="Descreva seu problema"
+            required></textarea>
+
+        <button type="submit">
+            Solicitar orçamento
+        </button>
+
+        <button type="button" onclick="esconderForm()">
+            Fechar
+        </button>
+
+    </form>
+
+    <!-- ABA LATERAL -->
+
+    <button class="aba-formulario"
+        type="button"
+        onclick="mostrarForm()">
+
+        Fale Conosco ❯
+
+    </button>
+
+    <!-- RODAPÉ -->
+
+    <footer class="rodape-servicos">
+
+        <img src="img/logo-cabecalho.png" alt="Mario">
+
+        <p>© 2026 Mario Bros - Encanadores</p>
+
+        <p>Projeto fictício para fins educacionais.</p>
+
+        <p>Desenvolvido por <strong>AN | DEV</strong></p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
